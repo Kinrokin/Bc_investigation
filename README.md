@@ -1,32 +1,27 @@
-# BC Investigation — Bartlett / Horace Mann
+# Bartlett / Horace Mann investigation
 
-**Canonical repository for the Bartlett Center / Horace Mann public-records investigation in St. Joseph, Missouri.**
+Robert King investigated the financial record and public decisions surrounding the Bartlett Center and the Horace Mann Community Center in St. Joseph, Missouri. The published financial statements reconcile. The circumstances of LaTonya Williams's departure from Bartlett remain disputed.
 
-This project was moved out of the unrelated data-center-water-audit repository on September 28, 2026. That repository is not the canonical home for this investigation.
+**Start with the [December 4 amendment](docs/AMENDMENT_2026-12-04.md).** It documents the November lease action, traces FY2025 cash from $72,278 to $55,108, and corrects the source inventory. The [September findings](docs/CURRENT_FINDINGS.md) retain their original time cutoff.
 
-## Start here
-- [Current findings](docs/CURRENT_FINDINGS.md)
-- [Portfolio case study](portfolio/CASE_STUDY.md)
-- [Financial data and definitions](data/README.md)
-- [Public source library](sources/README.md)
-- [IRS acquisition update](docs/IRS_ACQUISITION.md)
-- [Method and evidentiary limits](docs/METHOD_AND_LIMITS.md)
-- [Remaining records / source-first protocol](docs/RECORDS_AND_WITNESSES.md)
+- [Project case and Robert's contribution](portfolio/CASE_STUDY.md)
+- [Financial tables and source pages](data/README.md)
+- [Public source library](sources/README.md) and [verified recovery register](release/source-register.json)
+- [Methods and limits](docs/METHOD_AND_LIMITS.md) and [remaining evidence questions](docs/RECORDS_AND_WITNESSES.md)
+- [Historical September release](https://github.com/Kinrokin/Bc_investigation/releases/tag/bc-investigation-2026-09-28)
 
-## Evidentiary posture
-This is AI-assisted, source-linked citizen research. It is not a judicial finding, government audit, legal opinion, or political endorsement. Financial deterioration, corporate authority, property/licensing authority, the disputed employment sequence, and political-message sponsorship are separate questions and are not forced into one conclusion.
+## Reproduce the correction
 
-The current collected-record cutoff is September 28, 2026, before the evening City Council meeting. Later records should be added as dated updates.
+Python 3.10 or later runs the arithmetic, tests and local edition check without network access.
 
-## Reproduce calculations
-```bash
-python scripts/reconcile.py --out data/reconciliation_results.json
+```sh
+python scripts/reconcile.py
+python -m unittest discover -s tests
+python scripts/package_edition.py --out dist
 ```
 
-Passing arithmetic verifies the calculation, not the underlying alleged transaction.
-
-## Archive
-`archive/legacy_companion/` preserves the earlier Bartlett companion that had been nested in the water-audit repository. `archive/previous_release/` preserves the earlier Git portfolio package. Those are historical snapshots; current root-level findings govern where wording differs.
+The last command checks the reviewed release inventory, compares the distributed financial results with a fresh calculation, and writes the reader ZIP and SHA-256. After extracting the ZIP, run the same command with `--verify-only` in place of `--out dist`. The independent anchors come from the cited source pages. A failed comparison prints the exhibit and period.
 
 ## Authorship
-Research direction and ownership: Robert King. AI assistance: source organization, drafting, numerical checks, provenance management, and artifact production. Original publishers and agencies retain credit for their records.
+
+Robert King directed the investigation and interpretation. AI assisted with organizing sources, drafting, numerical checks and producing artifacts. Each public record retains its issuer's attribution. The September migration record and earlier publication logs preserve the history of the project.

@@ -2,6 +2,8 @@
 
 **Collected-record cutoff: September 28, 2026, before the evening Council meeting.** Source preservation was improved later that afternoon. This is an AI-assisted research synthesis, not a finding of legal liability or political culpability.
 
+For the later Council decision, financial bridge and source-file correction, read the [December 4 amendment](AMENDMENT_2026-12-04.md).
+
 ## 1. What is established
 The collected record supports a financial crisis predating September, a disputed executive separation during proposed provider-transition discussions, and a public decision to explore an interim childcare arrangement. The City had property and CDBG-administration roles, Bartlett's board controlled corporate decisions, and state agencies administered separate licensing, subsidy and meal-program processes. Those roles create identifiable records to inspect; they do not prove a common motive or instruction.
 
@@ -9,7 +11,7 @@ The September 28 City/United Way/YMCA release identifies YMCA as developing a **
 
 The September 21 release described a future permanent childcare provider. The September 28 release describes possible future uses and one or more tenants. That changes the public scope of planning, not proof of an adopted repurposing decision. The lease did not grant Bartlett the entire building or exclusive childcare use: Rooms 8–11 were excluded and the program description included broader family/youth/community services.
 
-Sources: [September 21 statement](../sources/originals/City_September21_2026_Statement.pdf), [September 28 statement](../sources/originals/City_September28_2026_Statement.pdf), [June packet, pp8–18](../sources/originals/City_June22_2026_Packet.pdf).
+Sources: [September 21 statement](../sources/originals/City_September21_2026_Statement.pdf), [September 28 statement](../sources/originals/City_September28_2026_Statement.pdf), [June packet, pp8–18](https://www.stjosephmo.gov/AgendaCenter/ViewFile/Minutes/_06222026-3330).
 
 ## 2. The financial story is not one missing payment
 The $512,652 decrease in the contribution/grant category is exactly reconstructed by these changes:
@@ -26,40 +28,40 @@ The $512,652 decrease in the contribution/grant category is exactly reconstructe
 
 The largest component is a combined category, not an identified $321,135 award. Award expirations, changing grants, claim entitlement, recognition and collections require underlying schedules. Private-donor withdrawal, state-payment disruption and one-time funding expiration must not be assigned by intuition.
 
-PPP forgiveness was nonrecurring FY2024 income. A separate $140,549 Employee Retention Credit receivable recognized in FY2022 was collected in FY2025. That cash receipt is not new FY2025 contribution revenue or a Missouri vendor payment. Audit Note12 identifies the $2,250 nonfinancial contribution as **land**, not donated legal or consulting work; the parcel remains unidentified.
+PPP forgiveness was nonrecurring FY2024 income. A separate $140,549 Employee Retention Credit receivable recognized in FY2022 was collected in FY2025. That cash receipt is not new FY2025 contribution revenue or a Missouri vendor payment. Audit Note 12 identifies the $2,250 nonfinancial contribution as **land**, not donated legal or consulting work; the parcel remains unidentified.
 
 Total FY2025 revenue was $469,885 against expenses of $733,865, producing a $263,980 decrease in net assets. Expenses fell $108,814 compared with FY2024; total revenue fell $463,912. Cash decreased $17,170, not $263,980. The $99,822 increase in liabilities includes $98,770 in newly recognized building-lease liabilities. It cannot be described wholesale as new unpaid vendors or payroll taxes.
 
-Source: [June packet, audit pp41–67; activities p47; cash p49; notes pp56,61–62](../sources/originals/City_June22_2026_Packet.pdf). Tables: [data](../data/README.md).
+Source: [June packet, audit pp41–67; activities p47; cash p49; notes pp56,61–62](https://www.stjosephmo.gov/AgendaCenter/ViewFile/Minutes/_06222026-3330). Tables: [data](../data/README.md).
 
 ## 3. Audit and liquidity
 The February 18, 2026 audit gives an unmodified financial-statement opinion while identifying substantial doubt about continuing operations. Management's going-concern explanation discusses public-payment delays, funding reductions and longer philanthropic cycles. It is management's explanation in the statements, not an adjudication of every agency's conduct.
 
-The Government Auditing Standards report identifies significant deficiency2025-1: insufficient segregation of financial duties. It reports no identified material weakness and no reportable noncompliance from its limited tests. A control weakness is not evidence of theft, and an audit opinion is not a guarantee of absence of misconduct. The $1,000 purchase approval in management's response is Bartlett's internal control, not the City's debt-write-off ceiling.
+The Government Auditing Standards report identifies significant deficiency 2025-1: insufficient segregation of financial duties. It reports no identified material weakness and no reportable noncompliance from its limited tests. A control weakness is not evidence of theft, and an audit opinion is not a guarantee of absence of misconduct. The $1,000 purchase approval in management's response is Bartlett's internal control, not the City's debt-write-off ceiling.
 
-The eight-month February2026 management accounts show $380,842.56 revenue, $426,463.84 expenses and a $45,621.28 deficit. They do not reveal September unrestricted cash, the next payroll amount or a bank covenant. The later public accounts discuss inability to meet payroll, but a named bank-trigger event and the actual bridge request remain unverified.
+The eight-month February 2026 management accounts show $380,842.56 revenue, $426,463.84 expenses and a $45,621.28 deficit. They do not reveal September unrestricted cash, the next payroll amount or a bank covenant. The later public accounts discuss inability to meet payroll, but a named bank-trigger event and the actual bridge request remain unverified.
 
-Source: [June packet, p32 and pp63–67](../sources/originals/City_June22_2026_Packet.pdf).
+Source: [June packet, p32 and pp63–67](https://www.stjosephmo.gov/AgendaCenter/ViewFile/Minutes/_06222026-3330).
 
 ## 4. CDBG: reconstruct the request, not just the service month
 The City-prepared chronology records delayed contract execution, missing documents and report-format issues, then payments. It is not each underlying email or a bank-settlement history. The August16,2024 draft to March26,2025 signature interval is222days, not nine months after the draft. It falls in the ninth month of a July-start fiscal year, a different measure.
 
 The November11 entry references board-minutes and City-representative provisions. The actual wording, powers, final acceptance and appointment are missing. An observer, liaison, voting director and contractual approval right are different mechanisms.
 
-The May–June2025 reimbursement group is recorded received August29 and paid September12:14days. The July–September2025 group is recorded received October21 and paid December12:52days, including49days before referral to Finance. The latter table references missing income statements and a government-shutdown notation; combined-report issues elsewhere should not be automatically assigned to this interval.
+The May–June2025 reimbursement group is recorded received August 29 and paid September12:14days. The July–September2025 group is recorded received October21 and paid December12:52days, including 49 days before referral to Finance. The latter table references missing income statements and a government-shutdown notation; combined-report issues elsewhere should not be automatically assigned to this interval.
 
 The 30-calendar-day reimbursement provision has an exception for requests reasonably believed improper. Receipt, correction, approval, agency draw, internal Finance referral and settlement must be distinguished. The October16,2025 HUD lapse plan said previously obligated CDBG money remained available for drawdown where further review was unnecessary. That defeats a universal shutdown explanation, not the possibility of a particular funding restriction.
 
-Sources: [June packet p6](../sources/originals/City_June22_2026_Packet.pdf); [HUD plan p14](../sources/originals/HUD_October16_2025_Lapse_Plan.pdf); [2CFR200.305](https://www.ecfr.gov/current/title-2/section-200.305). Governing award/version still matters.
+Sources: [June packet p6](https://www.stjosephmo.gov/AgendaCenter/ViewFile/Minutes/_06222026-3330); [HUD plan p14](../sources/originals/HUD_October16_2025_Lapse_Plan.pdf); [2CFR200.305](https://www.ecfr.gov/current/title-2/section-200.305). Governing award/version still matters.
 
 ## 5. Rent: a candidate explanation and a real printed discrepancy
 Reported City figures admit this candidate reconstruction: three old months at$2,806.88 equal$8,420.64; five equal$14,034.40; seven obligations total$19,648.16, while four installments of$4,912.03 total$19,648.12. The possible four-cent residual plus three current months at$2,905.12 reproduces$8,715.40.
 
-This is arithmetic consistency, not a recovered receivable entry. The signed schedule instead prints$2,806.28 for the prior period, and some annual/monthly rows do not reconcile. A3.5% candidate pattern explains several numbers but does not establish an agreed escalator. Obtain invoices, amendments and the receivable ledger before deciding which figures governed actual billing.
+This is arithmetic consistency, not a recovered receivable entry. The signed schedule instead prints$2,806.28 for the prior period, and some annual/monthly rows do not reconcile. A 3.5% candidate pattern explains several numbers but does not establish an agreed escalator. Obtain invoices, amendments and the receivable ledger before deciding which figures governed actual billing.
 
 The adopted current write-off policy remains unavailable in the collected record. A collection pause, accounting write-off, compromise and legal release are distinct. No arbitrary municipal dollar threshold is asserted.
 
-Sources: [September21 statement](../sources/originals/City_September21_2026_Statement.pdf); [June packet p12](../sources/originals/City_June22_2026_Packet.pdf); [reproducible arithmetic](../scripts/reconcile.py).
+Sources: [September 21 statement](../sources/originals/City_September21_2026_Statement.pdf); [June packet p12](https://www.stjosephmo.gov/AgendaCenter/ViewFile/Minutes/_06222026-3330); [reproducible arithmetic](../scripts/reconcile.py).
 
 ## 6. Personnel: the unresolved source and meaning
 Williams publicly described being told that help/funding would not come while she remained, in an account of the September17 discussion. The board describes an offered resignation followed by acceptance; she disputes that. The City acknowledges declining transition assistance while denying requesting resignation or exchanging debt relief for removal. The earlier board account attributes lack of need for her help to an unnamed provider.
@@ -81,7 +83,7 @@ No120-day cap appears in the retrieved City emergency-procurement provision. Its
 
 The primary retrieved DVN000550069 covers birth through12/capacity94. Historical DVN002688266 covered school-age care/capacity40. Those capacities cannot be added without establishing concurrent authorization; a blank historical summary does not establish program elimination. A child authorization, facility license, provider subsidy contract, vendor registration and meal-sponsor agreement are different records.
 
-Sources: [Resolution](../sources/originals/Bartlett_September25_2026_Resolution.pdf), [lease](../sources/originals/City_June22_2026_Packet.pdf), [procurement policy](../sources/originals/City_Procurement_Policy.pdf), [RSMo355.381](https://revisor.mo.gov/main/OneSection.aspx?section=355.381), [355.676](https://revisor.mo.gov/main/OneSection.aspx?section=355.676), [355.681](https://revisor.mo.gov/main/OneSection.aspx?section=355.681), [355.691](https://revisor.mo.gov/main/OneSection.aspx?section=355.691), [DESE primary record](https://healthapps.dhss.mo.gov/childcaresearch/Facility.aspx?LID=000550069).
+Sources: [Resolution](../sources/originals/Bartlett_September25_2026_Resolution.pdf), [lease](https://www.stjosephmo.gov/AgendaCenter/ViewFile/Minutes/_06222026-3330), [procurement policy](../sources/originals/City_Procurement_Policy.pdf), [RSMo355.381](https://revisor.mo.gov/main/OneSection.aspx?section=355.381), [355.676](https://revisor.mo.gov/main/OneSection.aspx?section=355.676), [355.681](https://revisor.mo.gov/main/OneSection.aspx?section=355.681), [355.691](https://revisor.mo.gov/main/OneSection.aspx?section=355.691), [DESE primary record](https://healthapps.dhss.mo.gov/childcaresearch/Facility.aspx?LID=000550069).
 
 ## 8. Political messages and source attribution
 The complete collected edition preserves recovered editorial crops of a message invoking the Bartlett controversy in electoral framing and a survey containing unfavorable propositions. A screenshot clock lacks the complete original delivery date; a recording of a screenshot is not a native SMS export. The original MP4s were not reacquired. The message, survey, platform, intermediary, commissioner and ultimate payer remain separate objects.
