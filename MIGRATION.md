@@ -8,3 +8,5 @@ On September 28, 2026, Bartlett/Horace Mann work was separated from `Kinrokin/da
 - Unrelated water-audit articles, utility-record requests, facility schemas, and data-center material were intentionally excluded.
 - Old workflows tied to the wrong repository were not carried over; validation/release automation is local to this repo.
 - Repository migration changes organization, not the underlying factual findings.
+
+The [December 4 source correction](docs/AMENDMENT_2026-12-04.md) identifies six empty September entries. The earlier migration description records the intended transfer. Use the December register to locate verified bytes.

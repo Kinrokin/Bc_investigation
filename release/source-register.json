@@ -1,0 +1,79 @@
+{
+  "checked": "2026-12-04",
+  "historical_revision": "5e8cc27440af18fe20701f53224006baba59e07b",
+  "september_release": {
+    "name": "Bc_Investigation_Portfolio_and_Sources.zip",
+    "sha256": "083bfab53fd001f08fd16a0a052cea512163c62d6e6f01ddb9a8b958eb873622",
+    "bytes": 3513010,
+    "emptyMembers": [
+      "archive/legacy_companion/Bartlett_Portfolio_Companion.zip",
+      "archive/previous_release/Bartlett_Git_Portfolio_and_Sources.zip",
+      "sources/extracts/Independent_Audit_FY2025_source_pp41-67.pdf",
+      "sources/originals/City_June22_2026_Packet.pdf",
+      "sources/originals/United_Way_2024_Annual_Report.pdf",
+      "sources/originals/United_Way_2025_Annual_Report.pdf"
+    ]
+  },
+  "verified_sources": [
+    {
+      "file": "City_June22_2026_Packet.pdf",
+      "url": "https://www.stjosephmo.gov/AgendaCenter/ViewFile/Minutes/_06222026-3330",
+      "sha256": "c4a88af9cc3737a0ca14f77985ff9f5d83a257851be02279bb2b3785d6cc2bc7",
+      "pages": 67,
+      "bytes": 3547343,
+      "kind": "publisher PDF"
+    },
+    {
+      "file": "United_Way_2025_Annual_Report.pdf",
+      "url": "https://www.stjosephunitedway.org/sites/stjosephunitedway/files/2025AnnualReport_Digital.pdf",
+      "sha256": "0b163cb97f69d2738e62aac6ae70154adcf7351214dffb851cbfd97d4c828e15",
+      "pages": 28,
+      "bytes": 8110513,
+      "kind": "publisher PDF"
+    },
+    {
+      "file": "United_Way_2024_Annual_Report.pdf",
+      "url": "https://www.stjosephunitedway.org/sites/stjosephunitedway/files/2024_Annual_Report_Final.pdf",
+      "sha256": "87dab5f7149be5ac69518049c26166b85bfb00de761cc4534027a62c5527f6e0",
+      "pages": 28,
+      "bytes": 6236979,
+      "kind": "publisher PDF"
+    },
+    {
+      "file": "City_November23_2026_Regular_Minutes.pdf",
+      "url": "https://www.stjosephmo.gov/AgendaCenter/ViewFile/Minutes/_11232026-3430",
+      "sha256": "32d1367093feaa9e30cd00cb6ee7183595113a661576e80bbd288233cbbadf8f",
+      "pages": 12,
+      "kind": "publisher PDF"
+    },
+    {
+      "file": "City_December07_2026_Agenda.pdf",
+      "url": "https://www.stjosephmo.gov/AgendaCenter/ViewFile/Agenda/_12072026-3436",
+      "sha256": "13b55e01887da0f14854bf488be50cd3cb1f1f2b4f706b42248d69ca47319041",
+      "pages": 7,
+      "kind": "publisher PDF"
+    },
+    {
+      "file": "Bartlett_Portfolio_Companion.zip",
+      "url": "https://raw.githubusercontent.com/Kinrokin/data-center-water-audit/ac3087d40ec0017c420684a57745f6a4b813d184/portfolio/bartlett-record/Bartlett_Portfolio_Companion.zip",
+      "sha256": "da38d2c60c728c8e895f4ad6478b27b9017b871ca15516c901e9d920254871d8",
+      "bytes": 4747609,
+      "members": 25,
+      "kind": "historical companion"
+    }
+  ],
+  "local_extract": {
+    "parent": "c4a88af9cc3737a0ca14f77985ff9f5d83a257851be02279bb2b3785d6cc2bc7",
+    "inclusive_pdf_pages": [
+      41,
+      67
+    ],
+    "pages": 27,
+    "reference_derivative_sha256": "faf0ffc2bf06b0205dac57ca0a2e891ff2d6c21dc6449de1fb55687e511a42be",
+    "note": "A fresh page extraction. New writer versions can encode the same pages differently."
+  },
+  "unrecovered": {
+    "name": "Bartlett_Git_Portfolio_and_Sources.zip",
+    "expectedSha256": "e01bdd8e483d7037f92cf3dfd12e81266d7c822d109f0fff817cecb169cf6298"
+  }
+}
