@@ -2,7 +2,9 @@
 
 Robert King investigated the financial record and public decisions surrounding the Bartlett Center and the Horace Mann Community Center in St. Joseph, Missouri. The published financial statements reconcile. The circumstances of LaTonya Williams's departure from Bartlett remain disputed.
 
-**Start with the [December 4 amendment](docs/AMENDMENT_2026-12-04.md).** It documents the November lease action, traces FY2025 cash from $72,278 to $55,108, and corrects the source inventory. The [September findings](docs/CURRENT_FINDINGS.md) retain their original time cutoff.
+**Read the [corrected cash-flow statement](docs/CASH_FLOW_CORRECTION_2026-12-04.md).** In FY2025, operations used $13,452, investing used $1,884 and financing used $1,834. Cash fell $17,170. The second December edition identifies how an earlier classification error produced the same total and preserves a $5 discrepancy printed in the FY2024 comparative. [One-page source exhibit](sources/extracts/Cash_Flow_June_packet_p49.pdf) · [Download the corrected edition](https://github.com/Kinrokin/Bc_investigation/releases/tag/bc-correction-2026-12-04-v2)
+
+The [December municipal and source amendment](docs/AMENDMENT_2026-12-04.md) documents the November lease action and source inventory. The [September findings](docs/CURRENT_FINDINGS.md) retain their original time cutoff.
 
 - [Project case and Robert's contribution](portfolio/CASE_STUDY.md)
 - [Financial tables and source pages](data/README.md)

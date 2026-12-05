@@ -13,7 +13,9 @@ United Way calendar-year institutional allocations are distinct from Bartlett fi
 - `expense.csv`: functional expense categories, not proof of propriety of each expenditure.
 - `balance.csv`: lease accounting distinguished from unpaid operating obligations.
 - `cash.csv`: FY2025 operating cash-flow components; not a dated bank ledger.
-- `cash_financing.csv`: the two signed FY2025 financing flows from packet page 49. Combining the operating and financing subtotals reconciles beginning and ending cash.
+- [Cash investing](cash_investing.csv) records the individual signed FY2025 and FY2024 investing lines.
+- [Cash financing](cash_financing.csv) records copier and building lease payments in the two years. A dash prints as zero for these activity rows.
+- [Cash statement](cash_statement.csv) records the three printed subtotals, cash balances and supplemental interest paid. Only the three activity subtotals enter the bridge. FY2024 printed financing exceeds the outflow implied by its two displayed payments by $5. [Source page and explanation](../docs/CASH_FLOW_CORRECTION_2026-12-04.md)
 - `internal.csv`: eight-month management figures; actuals and budgets are different.
 - `cdbg.csv`: City-recorded dates and amounts. Some reference dates are corrected submissions, not original receipt. Neither 14 nor 52 elapsed days alone adjudicates compliance.
 - `uw.csv`: reported allocations/approvals, not all receipts or contract terms.

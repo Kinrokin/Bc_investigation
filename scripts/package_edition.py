@@ -12,7 +12,7 @@ from reconcile import run
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = 'release/CONTENTS.sha256'
-EDITION = 'Bc_Investigation_2026-12-04'
+EDITION = 'Bc_Investigation_2026-12-04_v2'
 DIRECTORIES = ('archive', 'data', 'docs', 'portfolio', 'scripts', 'sources', 'tests', 'release', '.github')
 ROOT_FILES = ('README.md', 'MIGRATION.md', '.gitattributes', '.gitignore')
 
