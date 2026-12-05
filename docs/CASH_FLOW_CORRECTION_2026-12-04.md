@@ -2,7 +2,7 @@
 
 December 4, 2026 · Second edition
 
-Bartlett Center’s cash and cash equivalents fell **$17,170** in the year ended June 30, 2025, from **$72,278 to $55,108**. The first December edition assigned the remaining cash change after operations to two financing lines. Checking the category headings and both year columns on the signed financial statement shows the correct allocation. The one-page exhibit reproduces page 49 of the City’s 67-page PDF, numbered 7 within the audit. [Read the statement page](../sources/extracts/Cash_Flow_June_packet_p49.pdf) · [City-issued June packet, PDF p. 49](https://www.stjosephmo.gov/AgendaCenter/ViewFile/Minutes/_06222026-3330#page=49)
+Bartlett Center’s cash and cash equivalents fell **$17,170** in the year ended June 30, 2025, from **$72,278 to $55,108**. The first December edition assigned the remaining cash change after operations to two financing lines. Checking the category headings and both year columns on the audited statement shows the correct allocation. The one-page exhibit reproduces page 49 of the City’s 67-page PDF, numbered 7 within the audit. [Read the statement page](../sources/extracts/Cash_Flow_June_packet_p49.pdf) · [City-issued June packet, PDF p. 49](https://www.stjosephmo.gov/AgendaCenter/ViewFile/Minutes/_06222026-3330#page=49)
 
 | Cash and cash equivalents, US dollars | FY2025 | FY2024 comparative, as printed |
 |---|---:|---:|
