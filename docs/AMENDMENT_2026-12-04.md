@@ -4,18 +4,11 @@ The November 23 regular council minutes record adoption of Bill 322-26, Resoluti
 
 Bartlett's board and LaTonya Williams gave different accounts of her separation. The City's September 21 statement denied requesting her resignation. The later lease action supplies no new evidence resolving those accounts. The detailed lease terms require the signed agreement. [Board and Williams accounts](https://www.kq2.com/news/2026/09/21/bartlett-center-board-says-williams-resigned-williams-thats-not-accurate/) · [City statement](../sources/originals/City_September21_2026_Statement.pdf)
 
-## How $72,278 became $55,108
+## FY2025 cash bridge, corrected in the second December edition
 
-| FY2025 cash movement | US dollars |
-|---|---:|
-| Beginning cash | 72,278 |
-| Operating activities | −13,452 |
-| Copier lease payments | −2,834 |
-| Lease interest paid | −884 |
-| Total cash change | **−17,170** |
-| Ending cash | **55,108** |
+Operating activities used $13,452, investing used $1,884 and financing used $1,834. Cash decreased $17,170, from $72,278 to $55,108. The $263,980 decrease in net assets is an accrual measure. The second edition identifies and corrects two line assignments in the original version of this section and documents the comparative-year discrepancy. [Detailed correction and source page](CASH_FLOW_CORRECTION_2026-12-04.md) · [Original December edition](https://github.com/Kinrokin/Bc_investigation/releases/tag/bc-correction-2026-12-04)
 
-The reported $263,980 decrease in net assets belongs to a different accounting measure. The two financing lines complete the cash bridge. The six contribution-and-grant categories fell $512,652 in total. The $321,135 change in the government-grant category has no award-level allocation in the inspected statement. [Audited activities, packet p. 47](https://www.stjosephmo.gov/AgendaCenter/ViewFile/Minutes/_06222026-3330#page=47) · [Audited cash flows, packet p. 49](https://www.stjosephmo.gov/AgendaCenter/ViewFile/Minutes/_06222026-3330#page=49) · [Operating rows](../data/cash.csv) · [Financing rows](../data/cash_financing.csv)
+The six contribution-and-grant categories fell $512,652 in total. The $321,135 change in the government-grant category has no award-level allocation in the inspected statement. [Audited activities, packet p. 47](https://www.stjosephmo.gov/AgendaCenter/ViewFile/Minutes/_06222026-3330#page=47)
 
 ## Two United Way measures with different periods
 

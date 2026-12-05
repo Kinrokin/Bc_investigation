@@ -20,6 +20,8 @@ This edition links the June packet and United Way annual reports directly to the
 The two years each expose Form990 and SchedulesA,B,D,O. A listing is not a finding that no reportable transaction existed. These are not original IRSXML or certified taxPDFs. Public text copies are search aids; inspect passiveHTML for checkbox layout.
 
 ## Topic page extracts
+
+The [cash-flow exhibit](extracts/Cash_Flow_June_packet_p49.pdf) reproduces the City packet’s PDF page 49 (audit page 7). It was extracted from the verified 67-page source. The [second December amendment](../docs/CASH_FLOW_CORRECTION_2026-12-04.md) identifies the source columns and comparative-year discrepancy.
 [Lease, chronology and internal-account extracts](extracts/) are page subsets. The audit occupies [pages 41–67 of the original packet](https://www.stjosephmo.gov/AgendaCenter/ViewFile/Minutes/_06222026-3330#page=41). The optional source retrieval command described in the amendment creates a new 27-page local extract.
 
 ## Rights and timestamps

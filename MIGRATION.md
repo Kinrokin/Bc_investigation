@@ -10,3 +10,5 @@ On September 28, 2026, Bartlett/Horace Mann work was separated from `Kinrokin/da
 - Repository migration changes organization, not the underlying factual findings.
 
 The [December 4 source correction](docs/AMENDMENT_2026-12-04.md) identifies six empty September entries. The earlier migration description records the intended transfer. Use the December register to locate verified bytes.
+
+The [second December edition](docs/CASH_FLOW_CORRECTION_2026-12-04.md) publishes the statement page, corrected classifications and a comparative-year discrepancy. The first December tag and release assets remain available as the historical edition.

@@ -21,7 +21,7 @@ This Git edition publishes a readable case study, source documents, core tables 
 Source identification; raw-versus-derived labeling; exact arithmetic; uncertainty attached to the relevant proposition; correction without erasing history; privacy-separated publication; and a boundary between analysis, draft action and executed action.
 
 ## Limits
-The September collection left the later lease action open. The [December amendment](../docs/AMENDMENT_2026-12-04.md) supplies the November 23 Council action and the full cash bridge. The cause of the disputed separation and the identity of the text/survey commissioner remain unresolved. A large archive does not compensate for the missing original communication or transaction.
+The September collection left the later lease action open. The December editions document the November 23 Council action and correct the FY2025 cash-flow classifications. The case includes a balancing error that only a line-by-line source check exposed. [Council action](../docs/AMENDMENT_2026-12-04.md) · [Cash-flow correction and source exhibit](../docs/CASH_FLOW_CORRECTION_2026-12-04.md) The cause of the disputed separation and the identity of the text/survey commissioner remain unresolved. A large archive does not compensate for the missing original communication or transaction.
 
 ## Authorship
 Research direction and ownership: Robert King. AI assistance: source organization, drafting, numerical checks and document production. Agencies, source publishers and original reporters retain credit. AI assistance is not an independent witness or a professional credential.

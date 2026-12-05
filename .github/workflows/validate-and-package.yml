@@ -22,7 +22,7 @@ jobs:
           path: dist/
           if-no-files-found: error
   release:
-    if: github.event_name == 'push' && github.ref == 'refs/tags/bc-correction-2026-12-04'
+    if: github.event_name == 'push' && github.ref == 'refs/tags/bc-correction-2026-12-04-v2'
     needs: verify
     runs-on: ubuntu-latest
     permissions:
@@ -39,4 +39,4 @@ jobs:
         run: |
           cd dist
           sha256sum -c SHA256SUMS.txt
-          gh release create "$GITHUB_REF_NAME" --verify-tag --title "Bartlett / Horace Mann — December 4 correction" --notes "Dated source correction, updated Council record and reproducible financial reconciliation. The source inventory is inside the ZIP." *.zip SHA256SUMS.txt
+          gh release create "$GITHUB_REF_NAME" --verify-tag --title "Bartlett / Horace Mann — December 4 cash-flow correction (second edition)" --notes "Corrected FY2025 operating, investing and financing classifications, the comparative FY2024 discrepancy and the one-page issuer exhibit. The first December tag and download preserve the earlier edition." *.zip SHA256SUMS.txt

@@ -75,5 +75,17 @@
   "unrecovered": {
     "name": "Bartlett_Git_Portfolio_and_Sources.zip",
     "expectedSha256": "e01bdd8e483d7037f92cf3dfd12e81266d7c822d109f0fff817cecb169cf6298"
+  },
+  "cash_flow_correction": {
+    "parent": "City_June22_2026_Packet.pdf",
+    "parent_sha256": "c4a88af9cc3737a0ca14f77985ff9f5d83a257851be02279bb2b3785d6cc2bc7",
+    "pdf_page": 49,
+    "printed_audit_page": 7,
+    "file": "sources/extracts/Cash_Flow_June_packet_p49.pdf",
+    "bytes": 52484,
+    "sha256": "faf2623973c14b2aceb57a02938cdc54c10a21c41ae07df4fc4c38447b7a123b",
+    "kind": "One-page derivative of issuer PDF",
+    "superseded_release_tag": "bc-correction-2026-12-04",
+    "superseded_zip_sha256": "daf86936e75cca1cebfff1e1f7bfa34de31950e98725904d81c6badef7313335"
   }
 }

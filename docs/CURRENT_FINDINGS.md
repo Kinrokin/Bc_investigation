@@ -2,7 +2,7 @@
 
 **Collected-record cutoff: September 28, 2026, before the evening Council meeting.** Source preservation was improved later that afternoon. This is an AI-assisted research synthesis, not a finding of legal liability or political culpability.
 
-For the later Council decision, financial bridge and source-file correction, read the [December 4 amendment](AMENDMENT_2026-12-04.md).
+For subsequent developments, see the [December council and source amendment](AMENDMENT_2026-12-04.md) and [corrected cash-flow statement](CASH_FLOW_CORRECTION_2026-12-04.md).
 
 ## 1. What is established
 The collected record supports a financial crisis predating September, a disputed executive separation during proposed provider-transition discussions, and a public decision to explore an interim childcare arrangement. The City had property and CDBG-administration roles, Bartlett's board controlled corporate decisions, and state agencies administered separate licensing, subsidy and meal-program processes. Those roles create identifiable records to inspect; they do not prove a common motive or instruction.
